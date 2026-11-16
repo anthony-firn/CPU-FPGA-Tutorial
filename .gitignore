@@ -1,0 +1,9 @@
+increment.xo
+increment.xclbin
+host_app
+kernel_test
+*.log
+*.link_summary
+*.compile_summary
+_x/
+.Xil/
